@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "ramen",
+  "name": "RAMEN",
+  "author": "m0eak",
+  "version": "1.0.0",
+  "description": "Steaming 3-frame pixel-art ramen bowl (Meal: Hunger +35, Happy +15, Energy +5)",
+  "license": "MIT",
+  "category": "meal",
+  "hunger_gain": 35,
+  "happy_gain": 15,
+  "energy_gain": 5,
+  "frames": 3,
+  "mfd": "ramen.mfd",
+  "preview": "preview.png",
+  "tags": [
+    "ramen",
+    "meal",
+    "noodle",
+    "demo"
+  ]
+}
